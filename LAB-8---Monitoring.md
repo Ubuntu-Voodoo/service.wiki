@@ -33,4 +33,7 @@ Forwarded ports from Github Codespaces:
 
 
 
+# B. Instrument your application with custom metrics
+
+![image](https://user-images.githubusercontent.com/91627395/236387150-80a22286-bd7e-44bb-8191-6f700133dbf7.png)
 
